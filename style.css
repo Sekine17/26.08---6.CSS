@@ -1,0 +1,659 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    box-sizing: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.menu ul {
+    display: flex;
+    gap: 30px;
+}
+
+.menu ul li {
+    list-style: none;
+}
+
+.menu ul li a {
+    text-decoration: none;
+}
+
+.menu ul li a:hover {
+    color: #396cb8;
+}
+
+.ilksehife {
+    height: 100vh;
+    background-color: #d1e3fe;
+    width: 100%;
+}
+
+.basliq {
+    height: 50px;
+    background-color: black;
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.random {
+    color: orange;
+}
+
+.phone,
+.mail {
+    color: white;
+}
+
+.logo {
+    font-weight: 600;
+    font-size: 30px;
+    color: #396cb8;
+}
+
+.menu ul li a {
+    color: black;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.active {
+    color: #396cb8 !important;
+    font-size: 17px !important;
+}
+
+.menyu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.text h1 {
+    width: 420px;
+}
+
+.menyu .text {
+    font-size: 20px;
+}
+
+.sekil img {
+    height: 620px;
+    margin-right: 100px;
+    margin-right: 0;
+}
+
+.uclu .birinci {
+    height: 250px;
+    width: 300px;
+    border: 0px solid #333;
+    box-shadow: 0 0 20px #aca9a9;
+    outline: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    transition: .3s ease;
+
+}
+
+.birinci .icon {
+    font-size: 60px;
+}
+
+.birinci .icon-yazi {
+    margin-top: 10px;
+}
+
+#orta {
+    background-color: rgb(255, 166, 0);
+    color: white;
+}
+
+.birinci:hover {
+    background-color: rgb(255, 166, 0);
+    color: white;
+    transform: scale(1.1);
+}
+
+.uclu {
+    margin-top: 50px;
+    margin-bottom: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+
+}
+
+.text {
+    padding-left: 100px;
+    margin-top: 60px;
+
+    h1 {
+        color: #396cb8;
+        font-size: 40px;
+        padding-bottom: 20px;
+        line-height: 40px;
+        margin-top: -100px;
+    }
+
+    p {
+        padding-bottom: 30px;
+        width: 700px;
+    }
+
+    a {
+        background-color: orange;
+        text-decoration: none;
+        padding: 10px 20px;
+        color: white;
+        border-radius: 15px;
+        text-align: center;
+        justify-content: center;
+    }
+}
+
+.bars {
+    display: none;
+}
+
+.aboutus-hissesi {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 150px;
+    margin-right: 150px;
+    gap: 100px;
+    margin-bottom: 70px;
+}
+
+.aboutus-img img {
+    width: 600px;
+}
+
+.aboutus-text h1 {
+    margin-bottom: 20px;
+}
+
+.aboutus-text p {
+    margin-bottom: 20px;
+}
+
+.aboutus-text a {
+    padding: 10px 50px;
+    background-color: #095bd3;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    justify-content: center;
+    display: inline-block;
+}
+
+/*provide hisse*/
+
+.provide-hissesi {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #d1e3fe;
+    padding-left: 150px;
+    padding-right: 150px;
+    gap: 30px;
+}
+
+.provide-text h1 {
+    color: #095bd3;
+    margin-bottom: 20px;
+}
+
+.provide-text p {
+    margin-bottom: 20px;
+}
+
+.provide-text a {
+    padding: 10px 50px;
+    background-color: orange;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    justify-content: center;
+    display: inline-block;
+    border-radius: 10px;
+}
+
+/*our service hissesi*/
+
+.uclu-service {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.ourservice-hissesi h1 {
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+
+.uclu-service img {
+    width: 100px;
+}
+
+.uclu-service div {
+    width: 400px;
+    padding: 10px;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 10px #a1a0a0;
+}
+
+.uclu-service div p {
+    text-align: center;
+}
+
+.uclu-service div h3 {
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+
+.ourservice-hissesi {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 70px;
+}
+
+.ourservice-hissesi a {
+    margin-top: 20px;
+    padding: 10px 50px;
+    background-color: #095bd3;
+    color: white;
+    text-decoration: none;
+}
+
+/*contact us hissesi*/
+
+.hero1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.input-hissesi {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.input-hissesi input {
+    width: 600px;
+    height: 50px;
+    margin-bottom: 20px;
+    padding-left: 10px;
+    outline: none;
+    border: none;
+    box-shadow: 0 0 10px #9e9b9b;
+}
+
+#mesaj {
+    height: 100px;
+}
+
+#ad {
+    margin-top: 20px;
+}
+
+#gonder {
+    width: 200px;
+    text-align: center;
+    background-color: #095bd3;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/*footer hissesi*/
+footer {
+    background-color: #0a0f42;
+    height: 500px;
+    margin-top: 110px;
+}
+
+footer h1 {
+    text-align: center;
+    color: white;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.uclu-elaqe {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /*gap:200px;*/
+}
+
+.daire {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: #095bd3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    color: white !important;
+    cursor: pointer;
+}
+
+.daire:hover {
+    background-color: white;
+    color: #095bd3 !important;
+}
+
+.xett {
+    width: 380px !important;
+}
+
+.melumatlar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 320px;
+    margin-top: 20px;
+    color: white;
+    text-align: center;
+    font-size: 18px;
+}
+
+/*follow us*/
+
+.follow-us {
+    text-align: center;
+    padding-top: 50px;
+    color: white;
+}
+
+.follow-us h2 {
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.sosial-media {
+    padding-top: 10px;
+    font-size: 20px;
+}
+
+.fa-brands {
+    padding-left: 5px;
+    padding-bottom: 60px;
+    color: white !important;
+}
+
+footer p {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+
+
+@media screen and (max-width: 768px) {
+
+
+    .ilksehife {
+        width: 100%;
+        height: 750px;
+    }
+
+    .menu ul {
+        display: none;
+        gap: 30px;
+    }
+
+    .menu ul li {
+        list-style: none;
+    }
+
+    .menu ul li a {
+        text-decoration: none;
+    }
+
+    .telefon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .sekil img {
+        display: none;
+
+    }
+
+    .text h1 {
+        margin-top: 0px;
+        line-height: 50px;
+    }
+
+    .text p {
+        width: 400px;
+    }
+
+    .menyu {
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+
+    .text {
+        padding-left: 20px;
+    }
+
+    .bars {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 20px;
+        color: #396cb8;
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    /* 3 dene olan hisse*/
+
+    .uclu .birinci {
+        height: 250px;
+        padding: 0;
+        margin: 0;
+        border: 0px solid #333;
+        box-shadow: 0 0 20px #aca9a9;
+        outline: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        transition: .3s ease;
+
+    }
+
+
+    .uclu {
+        margin-top: 50px;
+        margin-bottom: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+        flex-direction: column;
+        width: 100%;
+        padding: 0 20px;
+
+    }
+
+    /*about us olan hisse*/
+
+    .aboutus-hissesi {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        margin-left: 20px;
+        margin-right: 20px;
+        gap: 50px;
+    }
+
+    .aboutus-img img {
+        width: 100%;
+        margin-right: 0px;
+        margin: auto;
+    }
+
+    .aboutus-text h1 {
+        margin-bottom: 20px;
+
+    }
+
+    .aboutus-text p {
+        margin-bottom: 20px;
+
+    }
+
+    .aboutus-text a {
+        padding: 10px 50px;
+        background-color: #095bd3;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        justify-content: center;
+        display: block;
+        text-align: center;
+        margin: auto;
+    }
+
+    /*provide hissesi*/
+
+    .provide-hissesi {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 40px;
+        padding: 60px 20px;
+        background-color: #d1e3fe;
+        height: auto;
+    }
+
+    .provide-text {
+        text-align: left;
+    }
+
+    .provide-text h1 {
+        color: #095bd3;
+        margin-bottom: 20px;
+    }
+
+    .provide-text p {
+        margin-bottom: 25px;
+    }
+
+    .provide-text a {
+        padding: 12px 40px;
+        background-color: orange;
+        color: white;
+        text-decoration: none;
+        border-radius: 10px;
+    }
+
+    .provide-img img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /*our service hissesi*/
+
+    .uclu-service {
+        flex-direction: column;
+    }
+
+
+    .hero1 {
+        flex-direction: column;
+        gap: 30px;
+        padding: 0 20px;
+    }
+
+    .input-hissesi {
+        width: 100%;
+    }
+
+    .input-hissesi h1 {
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 28px;
+    }
+
+    .input-hissesi input {
+        width: 100% !important;
+        max-width: 100%;
+        height: 50px;
+        margin-bottom: 15px;
+        font-size: 16px;
+    }
+
+    #mesaj {
+        height: 120px;
+    }
+
+    .xerite iframe {
+        width: 100%;
+        max-width: 100%;
+        height: 300px;
+    }
+
+    /*footer hissesi*/
+    footer {
+        background-color: #0a0f42;
+        height: auto;
+        margin-top: 110px;
+    }
+
+    .uclu-elaqe {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .xett {
+        display: none;
+    }
+
+    .melumatlar {
+        display: none;
+    }
+
+}
